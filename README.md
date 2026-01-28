@@ -149,5 +149,5 @@ EPE foam is durable and often reusable, depending on application and handling co
 
 If your business needs dependable protective materials, bluerose packaging is ready to help. From wholesale supply to custom solutions, we provide EPE foam packaging designed to protect products and support efficient operations.
 
-Choose bluerose packaging to confidently [**buy epe foam packaging**](https://www.bluerosepackaging.com/product/epe-foam-packaging/) and secure reliable protection for your shipments in South Orange County.
+Choose bluerose packaging to confidently [**buy epe foam packaging**](https://www.bluerosepackaging.com/location/south-orange-county/buy-wholesale-epe-foam-packaging-near-me-in-south-orange-county/) and secure reliable protection for your shipments in South Orange County.
 
